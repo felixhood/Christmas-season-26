@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#092a22">
+  <meta name="description" content="Evergreen Christmas Studio — create and share beautiful Christmas greetings.">
+  <title>Evergreen Christmas Studio | Christmas 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Evergreen Christmas Studio home">
+      <span class="brand-mark">✳</span>
+      <span><strong>EVERGREEN</strong><small>CHRISTMAS STUDIO</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#create">Create a card</a>
+      <a href="#collection">Card collection</a>
+      <a href="#music">Christmas music</a>
+    </nav>
+    <a class="header-cta" href="#create">Make a greeting <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> THE 2026 CHRISTMAS COLLECTION <span></span></div>
+        <h1>A little more joy.<br><em>A lot more meaning.</em></h1>
+        <p class="hero-copy">Celebrate the season with thoughtful words, timeless designs and the joy of sharing. Create a Christmas greeting for someone who matters.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#create">Create your Christmas card <span>→</span></a>
+          <a class="text-link" href="#collection">Explore the collection <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="sparkle">✦</span> Made for sharing joy — freely, with everyone.</div>
+      </div>
+      <div class="hero-art" aria-label="Decorative Christmas card preview">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-card back-card"></div>
+        <div class="hero-card front-card">
+          <div class="card-topline">SEASON'S GREETINGS</div>
+          <div class="wreath">✳</div>
+          <div class="hero-card-title">Merry<br>Christmas</div>
+          <div class="hero-card-sub">JOY · PEACE · GOODWILL</div>
+          <div class="card-stars">✦　✧　✦</div>
+          <div class="card-year">2026</div>
+        </div>
+        <div class="floating-star star-a">✦</div><div class="floating-star star-b">✧</div><div class="floating-star star-c">✦</div>
+        <div class="hero-caption"><span class="caption-dot"></span> THE ART OF A THOUGHTFUL GREETING</div>
+      </div>
+      <div class="hero-bottom"><span>01 / A SEASON TO SHARE</span><span>GHANA · CHRISTMAS 2026</span></div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span class="strip-icon">✧</span><strong>Beautifully personal</strong><small>Your words, your way</small></div>
+      <div><span class="strip-icon">♧</span><strong>Free for everyone</strong><small>No account required</small></div>
+      <div><span class="strip-icon">↗</span><strong>Easy to share</strong><small>WhatsApp, email and more</small></div>
+      <div><span class="strip-icon">♫</span><strong>Original music</strong><small>Made for this experience</small></div>
+    </section>
+
+    <section class="section create-section" id="create">
+      <div class="section-heading">
+        <div><div class="eyebrow dark-eyebrow">YOUR CHRISTMAS MESSAGE</div><h2>Create something<br><em>worth remembering.</em></h2></div>
+        <p>Choose a design, add your message and send a little festive joy to someone special.</p>
+      </div>
+      <div class="creator-layout">
+        <div class="editor-panel">
+          <div class="panel-heading"><span class="step-number">01</span><div><strong>Personalise your greeting</strong><small>Make it yours in a few moments.</small></div></div>
+          <label for="fromName">Your name <span>OPTIONAL</span></label>
+          <input id="fromName" maxlength="45" placeholder="e.g. Ama Mensah">
+          <label for="toName">Greeting recipient <span>OPTIONAL</span></label>
+          <input id="toName" maxlength="45" placeholder="e.g. Dear Michael">
+          <label for="wishMessage">Your Christmas message</label>
+          <textarea id="wishMessage" maxlength="360" rows="5">May this Christmas bring you peace, renewed hope and beautiful moments with the people who matter most. Wishing you joy today and throughout the New Year.</textarea>
+          <div class="char-count"><span id="charCount">159</span>/360 characters</div>
+          <div class="editor-divider"></div>
+          <div class="panel-heading compact"><span class="step-number">02</span><div><strong>Choose your card style</strong><small>Select a look that feels just right.</small></div></div>
+          <div class="style-options" id="styleOptions">
+            <button class="style-chip active" data-style="evergreen"><i class="swatch swatch-green"></i> Evergreen</button>
+            <button class="style-chip" data-style="gold"><i class="swatch swatch-gold"></i> Golden Hour</button>
+            <button class="style-chip" data-style="noel"><i class="swatch swatch-red"></i> Noël</button>
+            <button class="style-chip" data-style="midnight"><i class="swatch swatch-blue"></i> Midnight</button>
+            <button class="style-chip" data-style="ivory"><i class="swatch swatch-ivory"></i> Winter Ivory</button>
+            <button class="style-chip" data-style="berry"><i class="swatch swatch-berry"></i> Berry Velvet</button>
+          </div>
+          <button class="button button-dark full-button" id="refreshCard">Update my card <span>↗</span></button>
+          <p class="privacy-note"><span>♢</span> No account needed. Your message stays in your browser unless you choose to share it.</p>
+        </div>
+
+        <div class="preview-panel">
+          <div class="preview-top"><span>LIVE PREVIEW</span><span class="live-dot">● LIVE</span></div>
+          <div class="greeting-card theme-evergreen" id="greetingCard">
+            <div class="card-frame"></div>
+            <div class="preview-ornament ornament-left">✧</div><div class="preview-ornament ornament-right">✦</div>
+            <div class="preview-kicker">A SEASON OF JOY & PEACE</div>
+            <div class="preview-wreath">❧ ✳ ❧</div>
+            <div class="preview-to" id="previewTo">A warm greeting to you</div>
+            <h3>Merry<br><em>Christmas</em></h3>
+            <p class="preview-message" id="previewMessage">May this Christmas bring you peace, renewed hope and beautiful moments with the people who matter most. Wishing you joy today and throughout the New Year.</p>
+            <div class="preview-divider">✦</div>
+            <div class="preview-from" id="previewFrom">With warm wishes</div>
+            <div class="preview-year">2026</div>
+          </div>
+          <div class="preview-actions">
+            <button class="button button-gold" id="downloadCard">↓ Download card</button>
+            <button class="button button-outline" id="shareCard">↗ Share greeting</button>
+          </div>
+          <div class="share-hint" id="shareHint">Your card is ready to share with the people who matter.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection-section" id="collection">
+      <div class="section-heading collection-heading">
+        <div><div class="eyebrow dark-eyebrow">THE GREETING COLLECTION</div><h2>Find your kind<br><em>of Christmas.</em></h2></div>
+        <p>From understated elegance to festive sparkle, choose a card that says it beautifully.</p>
+      </div>
+      <div class="template-grid">
+        <button class="template-card template-evergreen selected" data-template="evergreen"><span class="template-label">01 / TIMELESS</span><span class="template-wreath">✳</span><strong>Merry<br>Christmas</strong><small>EVERGREEN & GOLD</small><span class="template-use">Use this design ↗</span></button>
+        <button class="template-card template-gold" data-template="gold"><span class="template-label">02 / LUMINOUS</span><span class="template-wreath">✧</span><strong>Season's<br>Greetings</strong><small>GOLDEN HOUR</small><span class="template-use">Use this design ↗</span></button>
+        <button class="template-card template-noel" data-template="noel"><span class="template-label">03 / CLASSIC</span><span class="template-wreath">❄</span><strong>Joyeux<br>Noël</strong><small>HOLIDAY RED</small><span class="template-use">Use this design ↗</span></button>
+        <button class="template-card template-midnight" data-template="midnight"><span class="template-label">04 / AFTER DARK</span><span class="template-wreath">✦</span><strong>Peace on<br>Earth</strong><small>MIDNIGHT BLUE</small><span class="template-use">Use this design ↗</span></button>
+        <button class="template-card template-ivory" data-template="ivory"><span class="template-label">05 / MINIMAL</span><span class="template-wreath">❋</span><strong>Warmest<br>Wishes</strong><small>WINTER IVORY</small><span class="template-use">Use this design ↗</span></button>
+        <button class="template-card template-berry" data-template="berry"><span class="template-label">06 / VELVET</span><span class="template-wreath">✺</span><strong>Joy to the<br>World</strong><small>BERRY VELVET</small><span class="template-use">Use this design ↗</span></button>
+      </div>
+    </section>
+
+    <section class="music-section" id="music">
+      <div class="music-copy">
+        <div class="eyebrow">THE EVERGREEN SOUND COLLECTION</div>
+        <h2>Let the season<br><em>have its melody.</em></h2>
+        <p>Enjoy a festive playlist featuring Christmas songs and greetings. Choose a track and press play — music starts only when you choose.</p>
+        <div class="music-note">♫ <span>Three festive audio tracks · Plays directly from this website</span></div>
+      </div>
+      <div class="music-player">
+        <div class="player-top"><span>NOW PLAYING</span><span class="equaliser" id="equaliser"><i></i><i></i><i></i><i></i></span></div>
+        <div class="album-art"><div class="album-star">✳</div><div class="album-title">EVERGREEN<br><em>CHRISTMAS SOUNDS</em></div><div class="album-year">FESTIVE PLAYLIST · 2026</div></div>
+        <div class="track-info"><div><strong id="trackName">Jingle Bells</strong><small id="trackMood">Christmas classic</small></div><span id="playStatus">READY</span></div>
+        <div class="track-list">
+          <button class="track active" data-track="0"><span>01</span><span><b>Jingle Bells</b><small>Christmas classic</small></span><span>▶</span></button>
+          <button class="track" data-track="1"><span>02</span><span><b>Merry Christmas Wishes</b><small>Festive greetings</small></span><span>▶</span></button>
+          <button class="track" data-track="2"><span>03</span><span><b>Joy to the World</b><small>Christmas carol</small></span><span>▶</span></button>
+        </div>
+        <audio id="musicAudio" preload="metadata"></audio>
+        <div class="player-controls"><button class="play-button" id="playButton" aria-label="Play music">▶</button><div class="volume-wrap"><span>VOLUME</span><input id="volume" type="range" min="0" max="100" value="45" aria-label="Music volume"></div><button class="stop-button" id="stopButton">STOP</button></div>
+        <p class="music-disclaimer">Select a song to play. Audio is hosted with this website; keep the page open while listening.</p>
+      </div>
+    </section>
+
+    <section class="closing-banner">
+      <div class="closing-star">✳</div>
+      <div class="eyebrow">A MESSAGE CAN MAKE A MOMENT</div>
+      <h2>Make someone's Christmas<br><em>a little brighter.</em></h2>
+      <a href="#create" class="button button-gold">Create a greeting card <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">✳</span><span><strong>EVERGREEN</strong><small>CHRISTMAS STUDIO</small></span></a>
+    <p>Created for sharing joy this Christmas season.</p>
+    <div><span>CHRISTMAS 2026</span><span class="footer-separator">·</span><span>MADE TO SHARE</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
